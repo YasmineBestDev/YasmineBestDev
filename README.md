@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jpg" width="100%" alt="Profile banner">
+  <img src="temp" width="100%" alt="Profile banner">
   <h1>Curious?</h1>
   <h6>Computer Science Student · Interested in Cybersecurity</h6>
 </div>
