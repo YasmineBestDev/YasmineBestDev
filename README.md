@@ -16,6 +16,14 @@
 
 ## tech.
 
+## Featured Projects
+
+<p align="center">
+  <a href="https://github.com/YasmineBestDev/northpole-village"><img src="cards/northpole.svg" width="400" alt="northpole-village"></a>
+  <a href="https://github.com/DAMEZ-Jean-25010581/SAE_PHP"><img src="cards/sae-php.svg" width="400" alt="SAE_PHP"></a>
+  <a href="https://github.com/YasmineBestDev/gamerella"><img src="cards/gamerella.svg" width="400" alt="gamerella"></a>
+</p>
+
 ### Backend
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
