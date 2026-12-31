@@ -62,6 +62,9 @@
 <img src="https://img.shields.io/github/stars/yasminebestdev?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/yasminebestdev&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github"/>
+
+![Snake eating my contributions](https://raw.githubusercontent.com/YasmineBestDev/YasmineBestDev/output/snake.svg)
+
 </div>
 
 <p align="center"><sub>. · <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> template by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yasminebestdev">GitSkins</a></sub></p>
