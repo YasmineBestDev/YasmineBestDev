@@ -2,8 +2,7 @@
   <img src="profileBanner.jpg" width="100%" alt="Profile banner">
   <br>
   <h3>Curious?</h3>
-  <h4>Yasmine Djebir - Student at Aix-Marseille-Université</h4>
-  <h6>Computer Science Student · Cybersecurity</h6>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Cybersecurity" alt="Typing introduction">
 </div>
 
 ## about me.
